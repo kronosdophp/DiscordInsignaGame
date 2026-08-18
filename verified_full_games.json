@@ -1,0 +1,1042 @@
+﻿[
+    {
+        "Name":  "ARK: Survival Evolved",
+        "Path":  "win64\\shootergame_be.exe"
+    },
+    {
+        "Name":  "Dolphin",
+        "Path":  "dolphin.exe"
+    },
+    {
+        "Name":  "The Walking Dead",
+        "Path":  "walkingdead101.exe"
+    },
+    {
+        "Name":  "Sonic Mania",
+        "Path":  "sonicmania.exe"
+    },
+    {
+        "Name":  "Golf With Your Friends",
+        "Path":  "golf with your friends.exe"
+    },
+    {
+        "Name":  "Arma 3",
+        "Path":  "arma 3\\arma3_x64.exe"
+    },
+    {
+        "Name":  "Project 64",
+        "Path":  "project64.exe"
+    },
+    {
+        "Name":  "RuneScape",
+        "Path":  "osbuddy64.exe"
+    },
+    {
+        "Name":  "The Binding of Isaac: Rebirth",
+        "Path":  "isaac-ng.exe"
+    },
+    {
+        "Name":  "Black Squad",
+        "Path":  "steam\\steamapps\\common\\black squad\\binaries\\win32\\steamlauncher.exe"
+    },
+    {
+        "Name":  "HIVESWAP: Act 1",
+        "Path":  "hiveswap-act1.exe"
+    },
+    {
+        "Name":  "Blade \u0026 Soul",
+        "Path":  "playbns.exe"
+    },
+    {
+        "Name":  "Sid Meier\u0027s Civilization V",
+        "Path":  "civilizationv_dx11.exe"
+    },
+    {
+        "Name":  "Diablo III",
+        "Path":  "diablo iii.exe"
+    },
+    {
+        "Name":  "StarCraft II: Battle Chest",
+        "Path":  "sc2.exe"
+    },
+    {
+        "Name":  "The Elder Scrolls V: Skyrim",
+        "Path":  "tesv.exe"
+    },
+    {
+        "Name":  "Tom Clancy\u0027s The Division",
+        "Path":  "thedivision.exe"
+    },
+    {
+        "Name":  "ShellShock Live",
+        "Path":  "shellshocklive.exe"
+    },
+    {
+        "Name":  "Space Engineers",
+        "Path":  "spaceengineers.exe"
+    },
+    {
+        "Name":  "Call of Duty: Black Ops III",
+        "Path":  "blackops3.exe"
+    },
+    {
+        "Name":  "Counter-Strike: Source",
+        "Path":  "counter-strike source\\hl2.exe"
+    },
+    {
+        "Name":  "Fallout 4",
+        "Path":  "fallout4.exe"
+    },
+    {
+        "Name":  "Fallout: New Vegas",
+        "Path":  "falloutnv.exe"
+    },
+    {
+        "Name":  "MapleStory",
+        "Path":  "maplestory.exe"
+    },
+    {
+        "Name":  "Half-Life 2",
+        "Path":  "hl2hl2.exe"
+    },
+    {
+        "Name":  "Battlefield 4",
+        "Path":  "bf4.exe"
+    },
+    {
+        "Name":  "XCOM 2",
+        "Path":  "xcom2.exe"
+    },
+    {
+        "Name":  "The Elder Scrolls V: Skyrim - Special Edition",
+        "Path":  "skyrim special edition\\skyrimse.exe"
+    },
+    {
+        "Name":  "Outlast",
+        "Path":  "olgame.exe"
+    },
+    {
+        "Name":  "Depth",
+        "Path":  "depthgame.exe"
+    },
+    {
+        "Name":  "Tabletop Simulator",
+        "Path":  "tabletop simulator.exe"
+    },
+    {
+        "Name":  "Trove",
+        "Path":  "trove\\glyphclientapp.exe"
+    },
+    {
+        "Name":  "Gang Beasts",
+        "Path":  "gang beasts.exe"
+    },
+    {
+        "Name":  "Town of Salem",
+        "Path":  "townofsalem.exe"
+    },
+    {
+        "Name":  "Robocraft",
+        "Path":  "robocraftclient.exe"
+    },
+    {
+        "Name":  "Golf It!",
+        "Path":  "golfit-win64-shipping.exe"
+    },
+    {
+        "Name":  "Shadowverse",
+        "Path":  "shadowverse.exe"
+    },
+    {
+        "Name":  "Killing Floor 2",
+        "Path":  "kfgame.exe"
+    },
+    {
+        "Name":  "StarCraft",
+        "Path":  "starcraft.exe"
+    },
+    {
+        "Name":  "Business Tour - Online Multiplayer Board Game",
+        "Path":  "businesstour.exe"
+    },
+    {
+        "Name":  "Fallout Shelter",
+        "Path":  "falloutshelter.exe"
+    },
+    {
+        "Name":  "Slime Rancher",
+        "Path":  "slimerancher.exe"
+    },
+    {
+        "Name":  "Last Man Standing",
+        "Path":  "lms.exe"
+    },
+    {
+        "Name":  "Titanfall 2",
+        "Path":  "titanfall2.exe"
+    },
+    {
+        "Name":  "Star Wars Battlefront",
+        "Path":  "starwarsbattlefront.exe"
+    },
+    {
+        "Name":  "Mount \u0026 Blade: Warband",
+        "Path":  "mountblade warband\\battlesizer.exe"
+    },
+    {
+        "Name":  "Star Wars: The Old Republic",
+        "Path":  "swtor.exe"
+    },
+    {
+        "Name":  "PlanetSide 2",
+        "Path":  "planetside2_x86.exe"
+    },
+    {
+        "Name":  "Psychonauts",
+        "Path":  "psychonauts.exe"
+    },
+    {
+        "Name":  "Call of Duty: World at War",
+        "Path":  "codwawmp.exe"
+    },
+    {
+        "Name":  "Crossout",
+        "Path":  "crossout.exe"
+    },
+    {
+        "Name":  "Dofus",
+        "Path":  "dofus.exe"
+    },
+    {
+        "Name":  "Comedy Night",
+        "Path":  "comedy night.exe"
+    },
+    {
+        "Name":  "Elite: Dangerous",
+        "Path":  "elitedangerous64.exe"
+    },
+    {
+        "Name":  "Wizard101",
+        "Path":  "wizard101.exe"
+    },
+    {
+        "Name":  "AdVenture Capitalist",
+        "Path":  "adventure-capitalist.exe"
+    },
+    {
+        "Name":  "Age of Empires II: HD Edition",
+        "Path":  "empires2.exe"
+    },
+    {
+        "Name":  "EVE Online",
+        "Path":  "exefile.exe"
+    },
+    {
+        "Name":  "Heat Signature",
+        "Path":  "heat_signature.exe"
+    },
+    {
+        "Name":  "DOOM",
+        "Path":  "doomx64.exe"
+    },
+    {
+        "Name":  "FTL: Faster Than Light",
+        "Path":  "ftlgame.exe"
+    },
+    {
+        "Name":  "Realm of the Mad God",
+        "Path":  "realm of the mad god.exe"
+    },
+    {
+        "Name":  "Just Cause 3",
+        "Path":  "justcause3.exe"
+    },
+    {
+        "Name":  "Portal",
+        "Path":  "hl2p.exe"
+    },
+    {
+        "Name":  "FIFA 17",
+        "Path":  "fifa17.exe"
+    },
+    {
+        "Name":  "Dragon Ball: Xenoverse 2",
+        "Path":  "db xenoverse 2\\xv2ins.exe"
+    },
+    {
+        "Name":  "Friday the 13th: The Game",
+        "Path":  "summercamp.exe"
+    },
+    {
+        "Name":  "Prison Architect",
+        "Path":  "prison architect.exe"
+    },
+    {
+        "Name":  "Tekken 7",
+        "Path":  "tekkengame-win64-shipping.exe"
+    },
+    {
+        "Name":  "The Escapists 2",
+        "Path":  "theescapists2.exe"
+    },
+    {
+        "Name":  "Crusader Kings II",
+        "Path":  "ck2game.exe"
+    },
+    {
+        "Name":  "Microtransaction Simulator",
+        "Path":  "microtransaction_simulator\\microsimulator.exe"
+    },
+    {
+        "Name":  "Middle-earth: Shadow of Mordor",
+        "Path":  "shadowofmordor.exe"
+    },
+    {
+        "Name":  "Metal Gear Solid V: The Phantom Pain",
+        "Path":  "mgsvtpp.exe"
+    },
+    {
+        "Name":  "Idle Champions of the Forgotten Realms",
+        "Path":  "idledragons.exe"
+    },
+    {
+        "Name":  "HuniePop",
+        "Path":  "huniepop.exe"
+    },
+    {
+        "Name":  "Ultimate Chicken Horse",
+        "Path":  "ultimatechickenhorse.exe"
+    },
+    {
+        "Name":  "NieR: Automata",
+        "Path":  "nierautomata.exe"
+    },
+    {
+        "Name":  "DARK SOULS II: Scholar of the First Sin",
+        "Path":  "game\\x360ce_x64.exe"
+    },
+    {
+        "Name":  "Total War: Warhammer II",
+        "Path":  "warhammer2.exe"
+    },
+    {
+        "Name":  "Skullgirls",
+        "Path":  "skullgirls.exe"
+    },
+    {
+        "Name":  "Farming Simulator 17",
+        "Path":  "farmingsimulator2017game.exe"
+    },
+    {
+        "Name":  "100% Orange Juice",
+        "Path":  "100orange.exe"
+    },
+    {
+        "Name":  "Call of Duty: Black Ops II",
+        "Path":  "t6sp.exe"
+    },
+    {
+        "Name":  "Sonic Adventure 2",
+        "Path":  "sonic2app.exe"
+    },
+    {
+        "Name":  "Dishonored",
+        "Path":  "dishonored.exe"
+    },
+    {
+        "Name":  "Sven Co-op",
+        "Path":  "svencoop.exe"
+    },
+    {
+        "Name":  "Tower Unite",
+        "Path":  "tower-win64-shipping.exe"
+    },
+    {
+        "Name":  "Dying Light",
+        "Path":  "dyinglightgame.exe"
+    },
+    {
+        "Name":  "Chivalry: Medieval Warfare",
+        "Path":  "cmw.exe"
+    },
+    {
+        "Name":  "ASTRONEER",
+        "Path":  "astro-win64-shipping.exe"
+    },
+    {
+        "Name":  "Creativerse",
+        "Path":  "creativerse.exe"
+    },
+    {
+        "Name":  "Oddworld: Abe\u0027s Oddysee",
+        "Path":  "oddworld abes oddysee\\abewin.exe"
+    },
+    {
+        "Name":  "Tom Clancy\u0027s Ghost Recon: Wildlands",
+        "Path":  "grw.exe"
+    },
+    {
+        "Name":  "Warhammer: End Times - Vermintide",
+        "Path":  "vermintide.exe"
+    },
+    {
+        "Name":  "Killing Floor",
+        "Path":  "killingfloor.exe"
+    },
+    {
+        "Name":  "Kerbal Space Program",
+        "Path":  "ksp_x64.exe"
+    },
+    {
+        "Name":  "Rise of the Tomb Raider",
+        "Path":  "rottr.exe"
+    },
+    {
+        "Name":  "Infestation: The New Z",
+        "Path":  "thenewz.exe"
+    },
+    {
+        "Name":  "Mirage: Arcane Warfare",
+        "Path":  "tbl-win64-shipping.exe"
+    },
+    {
+        "Name":  "Fistful of Frags",
+        "Path":  "fistful of frags\\sdk\\hl2.exe"
+    },
+    {
+        "Name":  "Star Wars Battlefront II",
+        "Path":  "starwarsbattlefrontii.exe"
+    },
+    {
+        "Name":  "Naruto Shippuden: Ultimate Ninja Storm 4",
+        "Path":  "naruto shippuden ultimate ninja storm 4\\x360ce_x64.exe"
+    },
+    {
+        "Name":  "TERA",
+        "Path":  "tera.exe"
+    },
+    {
+        "Name":  "Saints Row IV",
+        "Path":  "saintsrowiv.exe"
+    },
+    {
+        "Name":  "Absolver",
+        "Path":  "absolver-win64-shipping.exe"
+    },
+    {
+        "Name":  "Total War: Warhammer",
+        "Path":  "total war warhammer\\launcher\\launcher.exe"
+    },
+    {
+        "Name":  "Scrap Mechanic",
+        "Path":  "scrapmechanic.exe"
+    },
+    {
+        "Name":  "Oxygen Not Included",
+        "Path":  "oxygennotincluded.exe"
+    },
+    {
+        "Name":  "Half-Life",
+        "Path":  "hl.exe"
+    },
+    {
+        "Name":  "Nuclear Throne",
+        "Path":  "nuclearthrone.exe"
+    },
+    {
+        "Name":  "No More Room in Hell",
+        "Path":  "no more room in hell\\sdk\\hl2.exe"
+    },
+    {
+        "Name":  "The Sims 3",
+        "Path":  "ts3.exe"
+    },
+    {
+        "Name":  "Divinity: Original Sin - Enhanced Edition",
+        "Path":  "divinity original sin\\bin\\eocapp.exe"
+    },
+    {
+        "Name":  "Ravenfield",
+        "Path":  "ravenfield.exe"
+    },
+    {
+        "Name":  "Life Is Strange",
+        "Path":  "lifeisstrange.exe"
+    },
+    {
+        "Name":  "Saints Row: The Third",
+        "Path":  "saintsrowthethird.exe"
+    },
+    {
+        "Name":  "Planet Coaster",
+        "Path":  "planetcoaster.exe"
+    },
+    {
+        "Name":  "Dishonored 2",
+        "Path":  "dishonored2.exe"
+    },
+    {
+        "Name":  "Clustertruck",
+        "Path":  "clustertruck.exe"
+    },
+    {
+        "Name":  "Crush Crush",
+        "Path":  "crushcrush.exe"
+    },
+    {
+        "Name":  "Battlefield 3",
+        "Path":  "bf3.exe"
+    },
+    {
+        "Name":  "WWII Online",
+        "Path":  "wwiionline\\ww2.exe"
+    },
+    {
+        "Name":  "Company of Heroes 2",
+        "Path":  "reliccoh2.exe"
+    },
+    {
+        "Name":  "Realm Grinder",
+        "Path":  "realmgrinderdesktop.exe"
+    },
+    {
+        "Name":  "Project CARS",
+        "Path":  "pcars64.exe"
+    },
+    {
+        "Name":  "Half-Life: C.A.G.E.D.",
+        "Path":  "half_life_caged\\hl.exe"
+    },
+    {
+        "Name":  "Guitar Hero III: Legends of Rock",
+        "Path":  "gh3.exe"
+    },
+    {
+        "Name":  "Grand Theft Auto: San Andreas",
+        "Path":  "gta-sa.exe"
+    },
+    {
+        "Name":  "Hob",
+        "Path":  "hob.exe"
+    },
+    {
+        "Name":  "Fallout: A Post Nuclear Role Playing Game",
+        "Path":  "falloutw.exe"
+    },
+    {
+        "Name":  "Middle-earth: Shadow of War",
+        "Path":  "shadowofwar.exe"
+    },
+    {
+        "Name":  "Wolfenstein: The New Order",
+        "Path":  "wolfneworder_x64.exe"
+    },
+    {
+        "Name":  "Day of Infamy",
+        "Path":  "dayofinfamy_be.exe"
+    },
+    {
+        "Name":  "Deceit",
+        "Path":  "deceit.exe"
+    },
+    {
+        "Name":  "Darkest Dungeon",
+        "Path":  "darkest.exe"
+    },
+    {
+        "Name":  "Bendy and the Ink Machine",
+        "Path":  "batim.exe"
+    },
+    {
+        "Name":  "Besiege",
+        "Path":  "besiege.exe"
+    },
+    {
+        "Name":  "Life is Strange: Before the Storm",
+        "Path":  "life is strange - before the storm.exe"
+    },
+    {
+        "Name":  "Counter-Strike 2",
+        "Path":  "win64\\cs2.exe"
+    },
+    {
+        "Name":  "Counter-Strike: Global Offensive",
+        "Path":  "csgo.exe"
+    },
+    {
+        "Name":  "Grand Theft Auto V",
+        "Path":  "gta5.exe"
+    },
+    {
+        "Name":  "Minecraft",
+        "Path":  "minecraft.exe"
+    },
+    {
+        "Name":  "League of Legends",
+        "Path":  "leagueclient.exe"
+    },
+    {
+        "Name":  "VALORANT",
+        "Path":  "valorant.exe"
+    },
+    {
+        "Name":  "Cyberpunk 2077",
+        "Path":  "bin\\x64\\cyberpunk2077.exe"
+    },
+    {
+        "Name":  "Apex Legends",
+        "Path":  "r5apex.exe"
+    },
+    {
+        "Name":  "Fortnite",
+        "Path":  "fortniteclient-win64-shipping.exe"
+    },
+    {
+        "Name":  "Rust",
+        "Path":  "rustclient.exe"
+    },
+    {
+        "Name":  "Dota 2",
+        "Path":  "dota2.exe"
+    },
+    {
+        "Name":  "Terraria",
+        "Path":  "terraria.exe"
+    },
+    {
+        "Name":  "Overwatch",
+        "Path":  "overwatch.exe"
+    },
+    {
+        "Name":  "Elden Ring",
+        "Path":  "game\\eldenring.exe"
+    },
+    {
+        "Name":  "Rocket League",
+        "Path":  "rocketleague.exe"
+    },
+    {
+        "Name":  "Rainbow Six Siege",
+        "Path":  "rainbowsix.exe"
+    },
+    {
+        "Name":  "Dead by Daylight",
+        "Path":  "deadbydaylight.exe"
+    },
+    {
+        "Name":  "Genshin Impact",
+        "Path":  "genshinimpact.exe"
+    },
+    {
+        "Name":  "Among Us",
+        "Path":  "among us.exe"
+    },
+    {
+        "Name":  "Fall Guys",
+        "Path":  "fallguys_client.exe"
+    },
+    {
+        "Name":  "Palworld",
+        "Path":  "palworld.exe"
+    },
+    {
+        "Name":  "The Witcher 3: Wild Hunt",
+        "Path":  "bin\\x64\\witcher3.exe"
+    },
+    {
+        "Name":  "Stardew Valley",
+        "Path":  "stardew valley.exe"
+    },
+    {
+        "Name":  "Baldur\u0027s Gate 3",
+        "Path":  "bin\\bg3.exe"
+    },
+    {
+        "Name":  "Roblox",
+        "Path":  "robloxplayerbeta.exe"
+    },
+    {
+        "Name":  "Helldivers 2",
+        "Path":  "helldivers2.exe"
+    },
+    {
+        "Name":  "Team Fortress 2",
+        "Path":  "hl2tf.exe"
+    },
+    {
+        "Name":  "Garry\u0027s Mod",
+        "Path":  "hl2.exe"
+    },
+    {
+        "Name":  "Left 4 Dead 2",
+        "Path":  "left4dead2.exe"
+    },
+    {
+        "Name":  "Portal 2",
+        "Path":  "portal2.exe"
+    },
+    {
+        "Name":  "Payday 2",
+        "Path":  "payday2_win32_release.exe"
+    },
+    {
+        "Name":  "Sea of Thieves",
+        "Path":  "athena\\binaries\\win64\\sotgame.exe"
+    },
+    {
+        "Name":  "Destiny 2",
+        "Path":  "destiny2.exe"
+    },
+    {
+        "Name":  "Warframe",
+        "Path":  "warframe.x64.exe"
+    },
+    {
+        "Name":  "Phasmophobia",
+        "Path":  "phasmophobia.exe"
+    },
+    {
+        "Name":  "Lethal Company",
+        "Path":  "lethal company.exe"
+    },
+    {
+        "Name":  "The Sims 4",
+        "Path":  "game\\bin\\ts4_x64.exe"
+    },
+    {
+        "Name":  "Euro Truck Simulator 2",
+        "Path":  "bin\\win_x64\\eurotrucks2.exe"
+    },
+    {
+        "Name":  "American Truck Simulator",
+        "Path":  "bin\\win_x64\\amtrucks.exe"
+    },
+    {
+        "Name":  "BeamNG.drive",
+        "Path":  "bin64\\beamng.drive.x64.exe"
+    },
+    {
+        "Name":  "Factorio",
+        "Path":  "bin\\x64\\factorio.exe"
+    },
+    {
+        "Name":  "RimWorld",
+        "Path":  "rimworldwin64.exe"
+    },
+    {
+        "Name":  "Cities: Skylines",
+        "Path":  "cities.exe"
+    },
+    {
+        "Name":  "Hearts of Iron IV",
+        "Path":  "hoi4.exe"
+    },
+    {
+        "Name":  "Europa Universalis IV",
+        "Path":  "eu4.exe"
+    },
+    {
+        "Name":  "Stellaris",
+        "Path":  "stellaris.exe"
+    },
+    {
+        "Name":  "Sid Meier\u0027s Civilization VI",
+        "Path":  "civilizationvi.exe"
+    },
+    {
+        "Name":  "Brawlhalla",
+        "Path":  "brawlhalla.exe"
+    },
+    {
+        "Name":  "Geometry Dash",
+        "Path":  "geometrydash.exe"
+    },
+    {
+        "Name":  "Hollow Knight",
+        "Path":  "hollow_knight.exe"
+    },
+    {
+        "Name":  "Undertale",
+        "Path":  "undertale.exe"
+    },
+    {
+        "Name":  "Cuphead",
+        "Path":  "cuphead.exe"
+    },
+    {
+        "Name":  "Dead Cells",
+        "Path":  "deadcells.exe"
+    },
+    {
+        "Name":  "Hades",
+        "Path":  "x64\\hades.exe"
+    },
+    {
+        "Name":  "Slay the Spire",
+        "Path":  "slaythespire.exe"
+    },
+    {
+        "Name":  "Subnautica",
+        "Path":  "subnautica.exe"
+    },
+    {
+        "Name":  "Don\u0027t Starve Together",
+        "Path":  "bin64\\dontstarve_steam_x64.exe"
+    },
+    {
+        "Name":  "The Forest",
+        "Path":  "theforest.exe"
+    },
+    {
+        "Name":  "Sons of the Forest",
+        "Path":  "sonsoftheforest.exe"
+    },
+    {
+        "Name":  "Raft",
+        "Path":  "raft.exe"
+    },
+    {
+        "Name":  "Valheim",
+        "Path":  "valheim.exe"
+    },
+    {
+        "Name":  "7 Days to Die",
+        "Path":  "7daystodie.exe"
+    },
+    {
+        "Name":  "Project Zomboid",
+        "Path":  "projectzomboid64.exe"
+    },
+    {
+        "Name":  "DayZ",
+        "Path":  "dayz_x64.exe"
+    },
+    {
+        "Name":  "Squad",
+        "Path":  "squadgame.exe"
+    },
+    {
+        "Name":  "Escape from Tarkov",
+        "Path":  "escapefromtarkov.exe"
+    },
+    {
+        "Name":  "Hunt: Showdown",
+        "Path":  "bin64\\huntgame.exe"
+    },
+    {
+        "Name":  "Monster Hunter: World",
+        "Path":  "monsterhunterworld.exe"
+    },
+    {
+        "Name":  "Monster Hunter Rise",
+        "Path":  "mhrise.exe"
+    },
+    {
+        "Name":  "DARK SOULS III",
+        "Path":  "game\\darksoulsiii.exe"
+    },
+    {
+        "Name":  "Dark Souls: Remastered",
+        "Path":  "darksoulsremastered.exe"
+    },
+    {
+        "Name":  "Sekiro: Shadows Die Twice",
+        "Path":  "sekiro.exe"
+    },
+    {
+        "Name":  "Red Dead Redemption 2",
+        "Path":  "rdr2.exe"
+    },
+    {
+        "Name":  "Assassin\u0027s Creed Odyssey",
+        "Path":  "acodyssey.exe"
+    },
+    {
+        "Name":  "Assassin\u0027s Creed Valhalla",
+        "Path":  "acvalhalla.exe"
+    },
+    {
+        "Name":  "Far Cry 5",
+        "Path":  "bin\\farcry5.exe"
+    },
+    {
+        "Name":  "Far Cry 6",
+        "Path":  "bin\\farcry6.exe"
+    },
+    {
+        "Name":  "Watch Dogs 2",
+        "Path":  "bin\\watchdogs2.exe"
+    },
+    {
+        "Name":  "STAR WARS Jedi: Fallen Order",
+        "Path":  "swgame\\binaries\\win64\\starwarsjedifallenorder.exe"
+    },
+    {
+        "Name":  "Battlefield 1",
+        "Path":  "bf1.exe"
+    },
+    {
+        "Name":  "Battlefield V",
+        "Path":  "bfv.exe"
+    },
+    {
+        "Name":  "Battlefield 2042",
+        "Path":  "bf2042.exe"
+    },
+    {
+        "Name":  "Need for Speed Heat",
+        "Path":  "nfsheat.exe"
+    },
+    {
+        "Name":  "Forza Horizon 5",
+        "Path":  "forzahorizon5.exe"
+    },
+    {
+        "Name":  "Forza Horizon 4",
+        "Path":  "forzahorizon4.exe"
+    },
+    {
+        "Name":  "Assetto Corsa",
+        "Path":  "acs.exe"
+    },
+    {
+        "Name":  "F1 23",
+        "Path":  "f1_23.exe"
+    },
+    {
+        "Name":  "EA SPORTS FC 24",
+        "Path":  "fc24.exe"
+    },
+    {
+        "Name":  "NBA 2K24",
+        "Path":  "nba2k24.exe"
+    },
+    {
+        "Name":  "Tekken 8",
+        "Path":  "polar\\binaries\\win64\\tekken8-win64-shipping.exe"
+    },
+    {
+        "Name":  "Street Fighter 6",
+        "Path":  "streetfighter6.exe"
+    },
+    {
+        "Name":  "Mortal Kombat 1",
+        "Path":  "mk12\\binaries\\win64\\mk12.exe"
+    },
+    {
+        "Name":  "Honkai: Star Rail",
+        "Path":  "games\\starrail.exe"
+    },
+    {
+        "Name":  "Zenless Zone Zero",
+        "Path":  "games\\zenlesszonezero.exe"
+    },
+    {
+        "Name":  "Diablo IV",
+        "Path":  "diablo iv.exe"
+    },
+    {
+        "Name":  "World of Warcraft",
+        "Path":  "_retail_\\wow.exe"
+    },
+    {
+        "Name":  "Hearthstone",
+        "Path":  "hearthstone.exe"
+    },
+    {
+        "Name":  "Heroes of the Storm",
+        "Path":  "heroesofthestorm.exe"
+    },
+    {
+        "Name":  "StarCraft II",
+        "Path":  "support64\\sc2switcher_x64.exe"
+    },
+    {
+        "Name":  "SMITE",
+        "Path":  "binaries\\win64\\smite.exe"
+    },
+    {
+        "Name":  "Paladins",
+        "Path":  "binaries\\win64\\paladins.exe"
+    },
+    {
+        "Name":  "Path of Exile",
+        "Path":  "pathofexile_x64.exe"
+    },
+    {
+        "Name":  "Lost Ark",
+        "Path":  "efgame\\binaries\\win64\\lostark.exe"
+    },
+    {
+        "Name":  "Black Desert",
+        "Path":  "bin64\\blackdesert64.exe"
+    },
+    {
+        "Name":  "FINAL FANTASY XIV ONLINE",
+        "Path":  "ffxiv_dx11.exe"
+    },
+    {
+        "Name":  "The Elder Scrolls Online",
+        "Path":  "game\\client\\eso64.exe"
+    },
+    {
+        "Name":  "Guild Wars 2",
+        "Path":  "gw2-64.exe"
+    },
+    {
+        "Name":  "War Thunder",
+        "Path":  "win64\\aces.exe"
+    },
+    {
+        "Name":  "World of Tanks",
+        "Path":  "win64\\worldoftanks.exe"
+    },
+    {
+        "Name":  "World of Warships",
+        "Path":  "bin64\\worldofwarships64.exe"
+    },
+    {
+        "Name":  "Albion Online",
+        "Path":  "game\\albion-online.exe"
+    },
+    {
+        "Name":  "Deep Rock Galactic",
+        "Path":  "fsd\\binaries\\win64\\fsd-win64-shipping.exe"
+    },
+    {
+        "Name":  "Risk of Rain 2",
+        "Path":  "risk of rain 2.exe"
+    },
+    {
+        "Name":  "Celeste",
+        "Path":  "celeste.exe"
+    },
+    {
+        "Name":  "Enter the Gungeon",
+        "Path":  "etg.exe"
+    },
+    {
+        "Name":  "Supermarket Simulator",
+        "Path":  "supermarket simulator.exe"
+    },
+    {
+        "Name":  "Content Warning",
+        "Path":  "content warning.exe"
+    },
+    {
+        "Name":  "Manor Lords",
+        "Path":  "manorlords\\binaries\\win64\\manorlords-win64-shipping.exe"
+    },
+    {
+        "Name":  "V Rising",
+        "Path":  "vrising.exe"
+    },
+    {
+        "Name":  "Chained Together",
+        "Path":  "chainedtogether\\binaries\\win64\\chainedtogether-win64-shipping.exe"
+    },
+    {
+        "Name":  "Z1: Battle Royale",
+        "Path":  "h1z1 king of the kill\\h1z1.exe"
+    }
+]
