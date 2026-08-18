@@ -36,6 +36,12 @@ Abra o PowerShell na pasta do projeto e execute:
 powershell -ExecutionPolicy Bypass -File .\jogo.ps1
 ```
 
-1. Escolha a quantidade de jogos desejada (padrão: 140 novos jogos ou todos os 260).
-2. Escolha o modo de velocidade (padrão: Modo Turbo).
-3. Ao finalizar, vá ao Discord e aperte `Ctrl + R` para recarregar o cliente e visualizar suas novas insígnias no perfil!
+Escolha a quantidade de jogos desejada (padrão: 140 novos jogos ou todos os 260 jogos).
+Escolha o modo de velocidade:
+[2] RÁPIDO — 1 jogo por vez a cada 10 segundos.
+
+Observação sobre os insígnias: elas podem demorar um tempo para serem atualizadas, e isso depende do próprio Discord. Normalmente, pode levar até 24 horas ou até alguns dias para que apareçam na conta.
+
+Atualmente, essas insígnias estão sendo disponibilizadas apenas para algumas contas, pois o recurso ainda está em fase beta. Em breve, a previsão é que elas sejam disponibilizadas para todos.
+
+Última atualização: 18/08/2026
