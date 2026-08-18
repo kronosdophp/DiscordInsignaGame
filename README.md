@@ -6,7 +6,7 @@ Script em PowerShell para automatizar o desbloqueio da insígnia **"Variedade de
 
 ## 📸 Prova de Funcionamento
 
-![Insígnia Desbloqueada - Universalista](https://raw.githubusercontent.com/kronosdophp/DiscordInsignaGame/main/proof.png)
+![Insígnia Desbloqueada - Universalista](https://i.ibb.co/5W568mQ4/Capturar2.png)
 
 > **Insígnia alcançada**: *Variedade de jogos - UNIVERSALISTA (146+ jogos detectados)*
 
